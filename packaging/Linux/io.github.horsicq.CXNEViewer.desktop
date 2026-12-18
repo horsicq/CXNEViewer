@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=CXNEViewer
+GenericName=Binary Viewer
+Comment=NE (16-bit Windows and OS/2 executable) viewer: console, terminal and native GUI
+Exec=cxneviewer-gui %f
+Icon=cxneviewer
+Terminal=false
+Categories=Development;Utility;
+StartupWMClass=CXNEViewer
